@@ -1,0 +1,7 @@
+# compiled programs and editor/OS clutter
+*.o
+*.out
+*.exe
+*.dSYM/
+.DS_Store
+.vscode/

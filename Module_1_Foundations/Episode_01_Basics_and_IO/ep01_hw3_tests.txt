@@ -1,0 +1,44 @@
+# Episode 1 homework E1: Seconds to h-m-s (0 <= S <= 10^9)
+
+IN:
+3661
+OUT:
+1h 1m 1s
+END
+
+IN:
+0
+OUT:
+0h 0m 0s
+END
+
+IN:
+1000000000
+OUT:
+277777h 46m 40s
+END
+
+IN:
+59
+OUT:
+0h 0m 59s
+END
+
+IN:
+60
+OUT:
+0h 1m 0s
+END
+
+IN:
+3600
+OUT:
+1h 0m 0s
+END
+
+IN:
+86399
+OUT:
+23h 59m 59s
+END
+

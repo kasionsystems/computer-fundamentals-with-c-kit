@@ -1,0 +1,51 @@
+# Episode 1 homework C1: Square and cube (|N| <= 10^5)
+
+IN:
+3
+OUT:
+Square: 9
+Cube: 27
+END
+
+IN:
+-4
+OUT:
+Square: 16
+Cube: -64
+END
+
+IN:
+0
+OUT:
+Square: 0
+Cube: 0
+END
+
+IN:
+1
+OUT:
+Square: 1
+Cube: 1
+END
+
+IN:
+100000
+OUT:
+Square: 10000000000
+Cube: 1000000000000000
+END
+
+IN:
+-100000
+OUT:
+Square: 10000000000
+Cube: -1000000000000000
+END
+
+IN:
+2147
+OUT:
+Square: 4609609
+Cube: 9896830523
+END
+
