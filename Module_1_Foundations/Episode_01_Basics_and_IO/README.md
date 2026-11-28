@@ -14,9 +14,9 @@ Statements are in the Episode 1 PDF, Practise section.
 
 | PDF problem | Test file |
 |---|---|
-| C1 Square and cube | `ep01_hw1_tests.txt` |
-| C2 Three-number report | `ep01_hw2_tests.txt` |
-| E1 Seconds to h-m-s | `ep01_hw3_tests.txt` |
-| E2 Big sum, bigger product | `ep01_hw4_tests.txt` |
+| CP1 Square and cube | `ep01_cp1_tests.txt` |
+| CP2 Three-number report | `ep01_cp2_tests.txt` |
+| CP3 Seconds to h-m-s | `ep01_cp3_tests.txt` |
+| CP4 Big sum, bigger product | `ep01_cp4_tests.txt` |
 
 P1–P5 (predict and debug) are pen-and-paper; answers are at the end of the PDF.
