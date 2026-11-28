@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# AUTO-GRADER STYLE CODE CHECKER (C programming fundamentals)
+# AUTOMATED CODE CHECKER (C programming fundamentals)
 #
 # Usage:
 #   ./check.sh [-linux | -mac] [--lenient] [--asan] <source_file.c> <tests.txt>
@@ -120,7 +120,7 @@ echo "${BLU}[0/3] Platform: $PLATFORM$( [ "$ASAN" -eq 1 ] && echo " · sanitizer
 echo "${BLU}[1/3] Compiling: gcc $CFLAGS ...${RST}"
 if ! gcc $CFLAGS "$SOURCE_FILE" -o "$EXE_FILE" -lm 2> "$WORK/compile.log"; then
     cat "$WORK/compile.log"
-    echo "${RED}[FAIL] Compilation error or warning. An automated grader would give 0 marks.${RST}"
+    echo "${RED}[FAIL] Compilation error or warning. An automated checker would reject this program.${RST}"
     exit 1
 fi
 echo "${GRN}[PASS] Code compiled cleanly without warnings.${RST}"
