@@ -65,4 +65,4 @@ Lines between `IN:` and `OUT:` are typed into your program. Lines between `OUT:`
 Please open an issue on GitHub. Contributions (pull requests) are not accepted for now.
 
 ---
-© 2026 KasiOnSystems. All rights reserved. You may download, clone, run and use this kit for your own learning. Sharing, selling or publishing it, in whole or in part, needs written permission. See [LICENSE](LICENSE).
+© 2026 KasiOnSystems. All rights reserved. You may download, clone and run this kit for your own learning. Sharing links is welcome; copying, republishing or commercial use requires written permission. Independent material, not affiliated with or endorsed by any institution. See [LICENSE](LICENSE).
