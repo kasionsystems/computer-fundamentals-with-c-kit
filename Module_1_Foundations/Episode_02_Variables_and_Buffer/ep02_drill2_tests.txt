@@ -1,0 +1,20 @@
+IN:
+260142 9.456 B
+OUT:
+Roll: 260142 | CPI: 9.46 | Sec: B
+END
+
+IN:
+260001
+8.0
+A
+OUT:
+Roll: 260001 | CPI: 8.00 | Sec: A
+END
+
+IN:
+260555 10 c
+OUT:
+Roll: 260555 | CPI: 10.00 | Sec: c
+END
+

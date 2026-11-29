@@ -50,6 +50,7 @@ The course has 15 episodes in 3 modules. Each episode here matches the YouTube v
 | Module | Episode | Topic |
 |---|---|---|
 | 1 · Foundations | 1 | [Computing Basics, Structure of C & Standard I/O](Module_1_Foundations/Episode_01_Basics_and_IO/README.md) |
+| 1 · Foundations | 2 | [Variables, Data Types & Buffer Discipline](Module_1_Foundations/Episode_02_Variables_and_Buffer/README.md) |
 
 ## Test file format
 ```

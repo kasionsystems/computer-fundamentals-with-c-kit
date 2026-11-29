@@ -1,0 +1,33 @@
+IN:
+101 A
+102 B
+OUT:
+101 B
+102 A
+END
+
+IN:
+7 x 8 y
+OUT:
+7 y
+8 x
+END
+
+IN:
+260001 C
+260002 C
+OUT:
+260001 C
+260002 C
+END
+
+IN:
+5
+A
+6
+B
+OUT:
+5 B
+6 A
+END
+

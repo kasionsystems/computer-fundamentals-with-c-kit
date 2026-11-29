@@ -1,0 +1,24 @@
+IN:
+12 45
+OUT:
+45 12
+END
+
+IN:
+-7 -7
+OUT:
+-7 -7
+END
+
+IN:
+0 0
+OUT:
+0 0
+END
+
+IN:
+-3 8
+OUT:
+8 -3
+END
+

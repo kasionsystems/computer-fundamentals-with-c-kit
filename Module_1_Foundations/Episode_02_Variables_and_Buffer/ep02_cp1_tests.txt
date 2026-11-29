@@ -1,0 +1,36 @@
+IN:
+A
+OUT:
+A = 65
+next: B
+END
+
+IN:
+0
+OUT:
+0 = 48
+next: 1
+END
+
+IN:
+z
+OUT:
+z = 122
+next: {
+END
+
+IN:
+  
+   k
+OUT:
+k = 107
+next: l
+END
+
+IN:
+}
+OUT:
+} = 125
+next: ~
+END
+
