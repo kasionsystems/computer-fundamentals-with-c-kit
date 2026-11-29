@@ -19,4 +19,4 @@ Statements are in the Episode 2 PDF, Practise section.
 | CP3 Shop bill | `ep02_cp3_tests.txt` |
 | CP4 Exchange grades | `ep02_cp4_tests.txt` |
 
-P1–P5 (predict and debug) are pen-and-paper; answers are at the end of the PDF.
+P1–P5 (predict and debug) are pen-and-paper. Solutions to P1–P5 and CP1–CP4 are in the separate `Episode-2_Solutions.pdf`: open it only after you have attempted every problem.

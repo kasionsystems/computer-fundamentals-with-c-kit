@@ -19,4 +19,4 @@ Statements are in the Episode 1 PDF, Practise section.
 | CP3 Seconds to h-m-s | `ep01_cp3_tests.txt` |
 | CP4 Big sum, bigger product | `ep01_cp4_tests.txt` |
 
-P1–P5 (predict and debug) are pen-and-paper; answers are at the end of the PDF.
+P1–P5 (predict and debug) are pen-and-paper. Solutions to P1–P5 and CP1–CP4 are in the separate `Episode-1_Solutions.pdf`: open it only after you have attempted every problem.
